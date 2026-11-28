@@ -1,0 +1,6 @@
+{
+  "name": "PRICE HUNTER AI",
+  "description": "Stage 1 admin dashboard prototype for PRICE HUNTER AI, a trading signal analysis platform with strategy configuration, signal history, user, market, membership, and affiliate management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
